@@ -1,0 +1,32 @@
+Data Description
+
+date
+Deskripsi: Tanggal pengamatan data.
+Konteks: Digunakan sebagai penanda waktu untuk pengamatan dalam dataset. Data ini penting untuk analisis tren waktu (time-series).
+eur_usd
+Deskripsi: Nilai tukar antara Euro (EUR) dan Dolar AS (USD).
+Konteks: Nilai tukar ini mempengaruhi harga minyak karena hubungan ekonomi global dan dampak fluktuasi mata uang terhadap perdagangan minyak.
+inventory
+Deskripsi: Jumlah persediaan minyak mentah yang tersedia dalam jutaan barel.
+Konteks: Persediaan minyak memengaruhi harga pasar karena menunjukkan tingkat ketersediaan minyak. Tingginya persediaan cenderung menekan harga minyak.
+production
+Deskripsi: Tingkat produksi minyak mentah dalam juta barel per hari.
+Konteks: Produksi minyak mentah menjadi indikator pasokan global. Peningkatan produksi seringkali menurunkan harga minyak, sedangkan penurunan dapat menaikkannya.
+rigs
+Deskripsi: Jumlah rig pengeboran aktif yang digunakan untuk eksplorasi minyak.
+Konteks: Jumlah rig mencerminkan aktivitas eksplorasi minyak. Lebih banyak rig menunjukkan peningkatan eksplorasi dan potensi pasokan masa depan.
+inflation
+Deskripsi: Tingkat inflasi tahunan dalam persentase.
+Konteks: Inflasi mempengaruhi daya beli dan biaya produksi, yang dapat berdampak pada harga minyak.
+price_6m_rolling
+Deskripsi: Rata-rata bergerak (rolling average) harga minyak mentah selama 6 bulan terakhir.
+Konteks: Digunakan untuk menangkap tren jangka menengah harga minyak untuk analisis prediksi.
+price_12m_rolling
+Deskripsi: Rata-rata bergerak (rolling average) harga minyak mentah selama 12 bulan terakhir.
+Konteks: Menunjukkan tren harga minyak dalam jangka panjang, membantu mengidentifikasi pola musiman atau fluktuasi tahunan.
+price_6m_lag
+Deskripsi: Harga minyak mentah 6 bulan sebelumnya.
+Konteks: Digunakan untuk menganalisis efek keterlambatan (lag) pada harga minyak terhadap variabel lain seperti inflasi atau produksi.
+current_price
+Deskripsi: Harga minyak mentah pada tanggal pengamatan, dalam USD per barrel.
+Konteks: Target variabel utama untuk prediksi harga minyak mentah.
